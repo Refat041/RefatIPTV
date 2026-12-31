@@ -4,7 +4,7 @@
 https://iptv-org.github.io/iptv/index.m3u
 
 #EXTINF:-1 group-title="Hindi",Hindi Channel 1
-https://example.com/hindi/index.m3u8
+https://https://raw.githubusercontent.com/Refat041/RefatIPTV/refs/heads/main/playlist.m3u/hindi/index.m3u8
 
 #EXTINF:-1 group-title="English",English Channel 1
 https://example.com/english/index.m3u8
