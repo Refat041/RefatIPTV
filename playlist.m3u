@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Bangla",Bangla Channel 1
+https://example.com/bangla/index.m3u8
+
+#EXTINF:-1 group-title="Hindi",Hindi Channel 1
+https://example.com/hindi/index.m3u8
+
+#EXTINF:-1 group-title="English",English Channel 1
+https://example.com/english/index.m3u8
+
+#EXTINF:-1 group-title="Movies",Movie 1
+https://example.com/movies/movie1.mp4
