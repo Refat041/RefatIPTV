@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Bangla",Bangla Channel 1
-https://example.com/bangla/index.m3u8
+https://iptv-org.github.io/iptv/index.m3u
 
 #EXTINF:-1 group-title="Hindi",Hindi Channel 1
 https://example.com/hindi/index.m3u8
